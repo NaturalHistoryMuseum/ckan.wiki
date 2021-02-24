@@ -1,4 +1,4 @@
-This is a fork of https://github.com/ckan/ckan with a few changes for the NHM's specific installation which runs https://data.nhm.ac.uk/.
+This is a fork of https://github.com/ckan/ckan with a few changes for the NHM's specific installation which runs at https://data.nhm.ac.uk/.
 
 If you're working on this fork, try to keep the below list of modifications up to date.
 The closer we can be to upstream CKAN the better so if we can revert any of these or merge them upstream, that'd be great!
