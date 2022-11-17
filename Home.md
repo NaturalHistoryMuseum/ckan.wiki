@@ -18,6 +18,12 @@ One day maybe we'll be able to just use straight upstream without our own fork, 
 | ckan/templates/organization/bulk_process.html | [Add some ARIA labels for WCAG](https://github.com/NaturalHistoryMuseum/ckan/commit/bc1aa0014c0167849c135f9d4ffd960d6ad9e3ef) | 2.9.7 |
 | ckan/templates/organization/members.html | [Add some ARIA labels for WCAG & a missing header](https://github.com/NaturalHistoryMuseum/ckan/commit/0af956ddefa0df2ff26340119d641c3f02cb16bc) | 2.9.7 |
 | ckan/templates/user/snippets/followee_dropdown.html | [Add some ARIA labels for WCAG](https://github.com/NaturalHistoryMuseum/ckan/commit/905e35ad116260ac20b4002f25a26fe5087f660f) | 2.9.7 |
-| ckan/views/api.py | [Chained actions](https://github.com/NaturalHistoryMuseum/ckan/commit/4b4ea424863a8b28cf6b8a27c8bb2f74b7395a36) though this one is a little muddy and needs to be tested to see if it's needed or not | 2.9.7 |
 | ckanext/reclineview/theme/public/recline_view.js | Various changes to support what we want to do with the data views | 2.9.7 |
 | ckanext/reclineview/theme/public/vendor/recline/recline.js | Various changes to support what we want to do with the data views | 2.9.7 |
+
+
+## Previous patches
+
+| Path | Reason | Fixed in
+| --- | --- | --- |
+| ckan/views/api.py | [Chained actions](https://github.com/NaturalHistoryMuseum/ckan/commit/4b4ea424863a8b28cf6b8a27c8bb2f74b7395a36) [not exposing attributes](https://github.com/ckan/ckan/issues/4597) | [ckan/ckan#5873](https://github.com/ckan/ckan/pull/5873) |
