@@ -23,6 +23,7 @@ One day maybe we'll be able to just use straight upstream without our own fork, 
 | ckanext/reclineview/theme/public/widget.recordcount.js | [Delimit main total count](https://github.com/NaturalHistoryMuseum/ckan/commit/9173a8f76e99d77ae3fb1c99296de4081bb7285c) | 2.9.7 |
 | requirements.txt | [Update zope.interface version so we can use setuptools > 64](https://github.com/NaturalHistoryMuseum/ckan/commit/ff2d9628433af56aa36b0312c87e2668534fab85) (this should be updated in CKAN 2.10) | 2.9.7 |
 | requirements.in | [Update zope.interface version so we can use setuptools > 64](https://github.com/NaturalHistoryMuseum/ckan/commit/ff2d9628433af56aa36b0312c87e2668534fab85) (this should be updated in CKAN 2.10) | 2.9.7 |
+| requirements-setuptools.txt | [Update setuptools requirements](https://github.com/NaturalHistoryMuseum/ckan/commit/5465c8d2937ead2eccc425052414d253775e5d0e) because we can't build our extensions in editable mode with setuptools < 64 | 2.9.7 |
 
 
 ## Previous patches
