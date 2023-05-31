@@ -8,22 +8,22 @@ One day maybe we'll be able to just use straight upstream without our own fork, 
 
 | Path | Reason | Last checked against
 | --- | --- | --- |
-| ckan/authz.py | [Allow plugin-defined chained auth funcs to override core auth funcs](https://github.com/NaturalHistoryMuseum/ckan/commit/01317082b065e1d6e14b9a90f7cc4f0cb6738774) | 2.9.7 |
-| ckan/public/base/javascript/modules/data-viewer.js | [Use content rather than outerHeight for setting dataviewer height](https://github.com/NaturalHistoryMuseum/ckan/commit/fa070ce6b523516a0d4834769548a51ae599e799) | 2.9.7 |
-| ckan/public/base/javascript/modules/resource-reorder.js | [ARIA labels for resources](https://github.com/NaturalHistoryMuseum/ckan/commit/5a4a82cb68c14dc1a3e226bfebbf3c4d99e53c0c) | 2.9.7 |
-| ckan/public/base/javascript/modules/resource-view-reorder.js | [ARIA labels for resources](https://github.com/NaturalHistoryMuseum/ckan/commit/5a4a82cb68c14dc1a3e226bfebbf3c4d99e53c0c) | 2.9.7 |
-| ckan/public/base/javascript/modules/table-selectable-rows.js | [ARIA labels for checkboxes](https://github.com/NaturalHistoryMuseum/ckan/commit/cd802da5aaa434fb135b25370f23dc36a4b7f9f9) | 2.9.7 |
-| ckan/public/base/javascript/notify.js | [ARIA labels for flash messages](https://github.com/NaturalHistoryMuseum/ckan/commit/c6050cb334f66c3edecf3f314679b4635ed4225e) | 2.9.7 |
-| ckan/templates/group/members.html | [Add some ARIA labels for WCAG & a missing header](https://github.com/NaturalHistoryMuseum/ckan/commit/f3493e71f17c9c2c047c4c896c1c567e9b0fa5bf) | 2.9.7 |
-| ckan/templates/organization/bulk_process.html | [ARIA labels for checkboxes](https://github.com/NaturalHistoryMuseum/ckan/commit/cd802da5aaa434fb135b25370f23dc36a4b7f9f9) | 2.9.7 |
-| ckan/templates/organization/members.html | [Add some ARIA labels for WCAG & a missing header](https://github.com/NaturalHistoryMuseum/ckan/commit/2b02737cc958b4144db5711a6334df99c59410b5) | 2.9.7 |
-| ckan/templates/user/snippets/followee_dropdown.html | [Add some ARIA labels for WCAG](https://github.com/NaturalHistoryMuseum/ckan/commit/905e35ad116260ac20b4002f25a26fe5087f660f) | 2.9.7 |
-| ckanext/reclineview/theme/public/recline_view.js | [Various changes to support what we want to do with the data views](https://github.com/NaturalHistoryMuseum/ckan/commit/7680dbafa617fd50b4e0be50905621fa90a2e7bc) | 2.9.7 |
-| ckanext/reclineview/theme/public/vendor/recline/recline.js | [Various changes to support what we want to do with the data views](https://github.com/NaturalHistoryMuseum/ckan/commit/9da0349603a37191ef103f67ab7d2a51f5597e7e) | 2.9.7 |
-| ckanext/reclineview/theme/public/widget.recordcount.js | [Delimit main total count](https://github.com/NaturalHistoryMuseum/ckan/commit/9173a8f76e99d77ae3fb1c99296de4081bb7285c) | 2.9.7 |
-| requirements.txt | [Update zope.interface version so we can use setuptools > 64](https://github.com/NaturalHistoryMuseum/ckan/commit/ff2d9628433af56aa36b0312c87e2668534fab85) (this should be updated in CKAN 2.10) | 2.9.7 |
-| requirements.in | [Update zope.interface version so we can use setuptools > 64](https://github.com/NaturalHistoryMuseum/ckan/commit/ff2d9628433af56aa36b0312c87e2668534fab85) (this should be updated in CKAN 2.10) | 2.9.7 |
-| requirements-setuptools.txt | [Update setuptools requirements](https://github.com/NaturalHistoryMuseum/ckan/commit/5465c8d2937ead2eccc425052414d253775e5d0e) because we can't build our extensions in editable mode with setuptools < 64 | 2.9.7 |
+| ckan/authz.py | [Allow plugin-defined chained auth funcs to override core auth funcs](https://github.com/NaturalHistoryMuseum/ckan/commit/01317082b065e1d6e14b9a90f7cc4f0cb6738774) | 2.9.9 |
+| ckan/public/base/javascript/modules/data-viewer.js | [Use content rather than outerHeight for setting dataviewer height](https://github.com/NaturalHistoryMuseum/ckan/commit/fa070ce6b523516a0d4834769548a51ae599e799) | 2.9.9 |
+| ckan/public/base/javascript/modules/resource-reorder.js | [ARIA labels for resources](https://github.com/NaturalHistoryMuseum/ckan/commit/5a4a82cb68c14dc1a3e226bfebbf3c4d99e53c0c) | 2.9.9 |
+| ckan/public/base/javascript/modules/resource-view-reorder.js | [ARIA labels for resources](https://github.com/NaturalHistoryMuseum/ckan/commit/5a4a82cb68c14dc1a3e226bfebbf3c4d99e53c0c) | 2.9.9 |
+| ckan/public/base/javascript/modules/table-selectable-rows.js | [ARIA labels for checkboxes](https://github.com/NaturalHistoryMuseum/ckan/commit/cd802da5aaa434fb135b25370f23dc36a4b7f9f9) | 2.9.9 |
+| ckan/public/base/javascript/notify.js | [ARIA labels for flash messages](https://github.com/NaturalHistoryMuseum/ckan/commit/c6050cb334f66c3edecf3f314679b4635ed4225e) | 2.9.9 |
+| ckan/templates/group/members.html | [Add some ARIA labels for WCAG & a missing header](https://github.com/NaturalHistoryMuseum/ckan/commit/f3493e71f17c9c2c047c4c896c1c567e9b0fa5bf) | 2.9.9 |
+| ckan/templates/organization/bulk_process.html | [ARIA labels for checkboxes](https://github.com/NaturalHistoryMuseum/ckan/commit/cd802da5aaa434fb135b25370f23dc36a4b7f9f9) | 2.9.9 |
+| ckan/templates/organization/members.html | [Add some ARIA labels for WCAG & a missing header](https://github.com/NaturalHistoryMuseum/ckan/commit/2b02737cc958b4144db5711a6334df99c59410b5) | 2.9.9 |
+| ckan/templates/user/snippets/followee_dropdown.html | [Add some ARIA labels for WCAG](https://github.com/NaturalHistoryMuseum/ckan/commit/905e35ad116260ac20b4002f25a26fe5087f660f) | 2.9.9 |
+| ckanext/reclineview/theme/public/recline_view.js | [Various changes to support what we want to do with the data views](https://github.com/NaturalHistoryMuseum/ckan/commit/7680dbafa617fd50b4e0be50905621fa90a2e7bc) | 2.9.9 |
+| ckanext/reclineview/theme/public/vendor/recline/recline.js | [Various changes to support what we want to do with the data views](https://github.com/NaturalHistoryMuseum/ckan/commit/9da0349603a37191ef103f67ab7d2a51f5597e7e) | 2.9.9 |
+| ckanext/reclineview/theme/public/widget.recordcount.js | [Delimit main total count](https://github.com/NaturalHistoryMuseum/ckan/commit/9173a8f76e99d77ae3fb1c99296de4081bb7285c) | 2.9.9 |
+| requirements.txt | [Update zope.interface version so we can use setuptools > 64](https://github.com/NaturalHistoryMuseum/ckan/commit/ff2d9628433af56aa36b0312c87e2668534fab85) (this should be updated in CKAN 2.10) | 2.9.9 |
+| requirements.in | [Update zope.interface version so we can use setuptools > 64](https://github.com/NaturalHistoryMuseum/ckan/commit/ff2d9628433af56aa36b0312c87e2668534fab85) (this should be updated in CKAN 2.10) | 2.9.9 |
+| requirements-setuptools.txt | [Update setuptools requirements](https://github.com/NaturalHistoryMuseum/ckan/commit/5465c8d2937ead2eccc425052414d253775e5d0e) because we can't build our extensions in editable mode with setuptools < 64 | 2.9.9 |
 
 
 ## Previous patches
